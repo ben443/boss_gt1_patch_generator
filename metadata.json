@@ -1,0 +1,6 @@
+{
+  "name": "Editor GT1-AI — BOSS GT-1 Visual Editor & AI Patch Studio",
+  "description": "A visual signal-chain editor, librarian, and AI tone builder for the BOSS GT-1 guitar effects processor. Describe any guitar tone in plain English, tweak parameters with vector pedals and amp panels, manage CTL1/EXP1 assigns, and import/export BOSS Tone Studio .tsl files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
